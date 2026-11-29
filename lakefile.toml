@@ -1,0 +1,6 @@
+name = "jsp001021"
+version = "0.1.0"
+defaultTargets = ["Jsp001021"]
+
+[[lean_lib]]
+name = "Jsp001021"
