@@ -116,6 +116,23 @@ No network access and no Mathlib; the build takes well under a second.
   and reports that of the 55 single-edge flips of `t11` only 3 keep both the
   tournament structure and a chain bound of 4.
 
+## A search that learns, and what it found
+
+`tools/learn.c` is the current search; `tools/LEARNING.md` documents it and the run
+log (`tools/runs.log`). It scores a table by two numbers, the length of its longest
+chain and the number of chains of that length, so the search has a direction on the
+plateaus where the old hill climber stopped; it sets its own temperature from the
+measured acceptance rate; and it keeps the best table for each `(n, bound)` in
+`tools/learned.txt`, so a later run starts from what an earlier one saved. Repeated
+runs therefore improve the same table over time: at `n = 14` the number of longest
+chains went `88 → 74 → 49 → 43` over four runs, and at `n = 15` a second pass found
+a table with a *single* longest chain of six. `tools/verify_learned.py` recomputes both
+numbers for every stored table with unrelated code and reports all of them `ok`.
+
+The runs found no 12- to 14-vertex tournament whose longest chain is as short as the
+Erdős–Moser lower bound `⌊log₂ n⌋ + 1 = 4`; the best they reach is five. That is
+consistent with the conjecture failing from `n = 12` on and is **not** a proof of it.
+
 ## Why this is not a submission
 
 The prize rules in `TheJustinSunPrize/awards` (read from the repository on

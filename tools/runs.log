@@ -1,0 +1,35 @@
+--- pass 1: ./learn 11 4 200000 20 7 1
+n=11 bound<=4 best chain=4 longest-chain count=65 after 4000000 moves, temp=0.02
+rows=[1194, 496, 1795, 1110, 229, 1420, 1573, 844, 601, 59, 914]
+--- pass 1: ./learn 12 4 200000 20 7 1
+n=12 bound<=4 best chain=5 longest-chain count=5 after 4000000 moves, temp=0.02
+rows=[1672, 1309, 625, 2836, 2465, 843, 2715, 2094, 3269, 1426, 252, 1575]
+--- pass 1: ./learn 13 4 200000 20 7 1
+n=13 bound<=4 best chain=5 longest-chain count=7 after 4000000 moves, temp=0.02
+rows=[7044, 4529, 2898, 5143, 1761, 4685, 2187, 1324, 6264, 5578, 2407, 698, 3284]
+--- pass 1: ./learn 14 5 60000 15 7 1
+n=14 bound<=5 best chain=5 longest-chain count=39 after 900000 moves, temp=0.02
+rows=[11420, 13577, 1402, 5360, 13858, 10691, 3731, 6422, 2649, 4271, 11168, 12830, 9573, 972]
+--- pass 1: ./learn 15 6 20000 10 7 1
+n=15 bound<=6 best chain=6 longest-chain count=2 after 200000 moves, temp=0.02
+rows=[30040, 25877, 2665, 6626, 16012, 12691, 27314, 2823, 19028, 27691, 8684, 5155, 1990, 22924, 7356]
+--- pass 2: ./learn 11 4 200000 20 7 1
+starting from the learned table: n=11 bound=4 best=4 count=65
+n=11 bound<=4 best chain=4 longest-chain count=65 after 4000000 moves, temp=0.02
+rows=[1194, 496, 1795, 1110, 229, 1420, 1573, 844, 601, 59, 914]
+--- pass 2: ./learn 12 4 200000 20 7 1
+starting from the learned table: n=12 bound=4 best=5 count=5
+n=12 bound<=4 best chain=5 longest-chain count=5 after 4000000 moves, temp=0.02
+rows=[1672, 1309, 625, 2836, 2465, 843, 2715, 2094, 3269, 1426, 252, 1575]
+--- pass 2: ./learn 13 4 200000 20 7 1
+starting from the learned table: n=13 bound=4 best=5 count=7
+n=13 bound<=4 best chain=5 longest-chain count=7 after 4000000 moves, temp=0.02
+rows=[7044, 4529, 2898, 5143, 1761, 4685, 2187, 1324, 6264, 5578, 2407, 698, 3284]
+--- pass 2: ./learn 14 5 60000 15 7 1
+starting from the learned table: n=14 bound=5 best=5 count=39
+n=14 bound<=5 best chain=5 longest-chain count=39 after 900000 moves, temp=0.02
+rows=[11420, 13577, 1402, 5360, 13858, 10691, 3731, 6422, 2649, 4271, 11168, 12830, 9573, 972]
+--- pass 2: ./learn 15 6 20000 10 7 1
+starting from the learned table: n=15 bound=6 best=6 count=2
+n=15 bound<=6 best chain=6 longest-chain count=1 after 13238 moves, temp=0.02
+rows=[6618, 17076, 25033, 27842, 11852, 13341, 13218, 23088, 1210, 19757, 6343, 16742, 11038, 3971, 13681]
