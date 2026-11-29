@@ -40,7 +40,7 @@
 #include <math.h>
 
 #define MAXN 32
-#define MAXSET (1 << 16)
+#define MAXSET (1 << 18)
 
 static int n, out[MAXN];
 static int flen[MAXSET];       /* max chain length of a subset */
@@ -153,7 +153,7 @@ int main(int argc, char **argv) {
   int restarts = atoi(argv[4]);
   rs = argc > 5 ? (unsigned)atoi(argv[5]) : 1u;
   int goalcnt = argc > 6 ? atoi(argv[6]) : 1;
-  if (n > 16) { printf("this build handles n <= 16\n"); return 1; }
+  if (n > 18) { printf("this build handles n <= 18\n"); return 1; }
   npairs = n * (n - 1) / 2;
   const char *path = "tools/learned.txt";
 

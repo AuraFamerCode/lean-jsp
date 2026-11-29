@@ -126,7 +126,9 @@ measured acceptance rate; and it keeps the best table for each `(n, bound)` in
 `tools/learned.txt`, so a later run starts from what an earlier one saved. Repeated
 runs therefore improve the same table over time: at `n = 14` the number of longest
 chains went `88 → 74 → 49 → 43` over four runs, and at `n = 15` a second pass found
-a table with a *single* longest chain of six. `tools/verify_learned.py` recomputes both
+a table with a *single* longest chain of six, and after the memo was widened to
+`2^18` the same search reached 17- and 18-vertex tables with a longest chain of
+six. `tools/verify_learned.py` recomputes both
 numbers for every stored table with unrelated code and reports all of them `ok`.
 
 The runs found no 12- to 14-vertex tournament whose longest chain is as short as the

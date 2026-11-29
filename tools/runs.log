@@ -33,3 +33,15 @@ rows=[11420, 13577, 1402, 5360, 13858, 10691, 3731, 6422, 2649, 4271, 11168, 128
 starting from the learned table: n=15 bound=6 best=6 count=2
 n=15 bound<=6 best chain=6 longest-chain count=1 after 13238 moves, temp=0.02
 rows=[6618, 17076, 25033, 27842, 11852, 13341, 13218, 23088, 1210, 19757, 6343, 16742, 11038, 3971, 13681]
+--- pass 3: ./learn 16 6 30000 6 11 1
+starting from the learned table: n=16 bound=6 best=6 count=6
+n=16 bound<=6 best chain=6 longest-chain count=6 after 180000 moves, temp=0.02
+rows=[59662, 54668, 12192, 47732, 42119, 37075, 7959, 43849, 53816, 23603, 29097, 42290, 26773, 17250, 2300, 30276]
+--- pass 3: ./learn 17 6 4000 3 11 1
+starting from the learned table: n=17 bound=6 best=6 count=21
+n=17 bound<=6 best chain=6 longest-chain count=17 after 12000 moves, temp=0.03
+rows=[85254, 20432, 36202, 54355, 6629, 42635, 64801, 53837, 72360, 10333, 109456, 123048, 101927, 4511, 14132, 90899, 25342]
+--- pass 3: ./learn 18 7 4000 4 11 1
+starting from the learned table: n=18 bound=7 best=6 count=46
+n=18 bound<=7 best chain=6 longest-chain count=46 after 75 moves, temp=1.00
+rows=[209388, 28069, 84696, 232226, 31531, 171204, 145050, 44312, 150116, 201891, 104733, 62017, 49550, 120620, 67305, 213847, 6642, 97430]

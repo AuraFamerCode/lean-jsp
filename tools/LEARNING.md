@@ -57,6 +57,9 @@ Two passes of `./learn 11 4 …`, `12 4 …`, `13 4 …`, `14 5 …` and `15 6 �
 | 13 | 4 | 5, 7 | 5, 7 |
 | 14 | 5 | 5, 39 | 5, 39 |
 | 15 | 6 | 6, 2 | **6, 1** |
+| 16 | 6 | 6, 6 | 6, 6 |
+| 17 | 6 | 6, 21 | **6, 17** |
+| 18 | 7 | 6, 46 | 6, 46 |
 
 Earlier repeats of the 14-vertex run show the objective moving over time as well:
 starting from nothing the count of longest chains went `88 → 74 → 49 → 43` across
@@ -64,7 +67,13 @@ four runs, each one beginning from the table the last one saved.
 
 `tools/verify_learned.py` recomputes both numbers for every stored table in
 Python, from the vertex rows rather than from the learner's pair bits, and reports
-all five tables as `ok`.
+all eight tables as `ok`.
+
+The three larger sizes were added by widening the memo (`MAXSET`) to `2^18`; each
+of them reaches a longest chain of only six, which is well below the Erdős–Moser
+lower bound's growth `⌊log₂ n⌋ + 1` (`5` at `n = 18`) only by comparison, not by
+proof: the lower bound says every such tournament has a chain of `5`, and these
+tables have `6`, so they say nothing against it.
 
 ## What this does and does not say
 
